@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.game.engine","l":"CombatEngine"},{"p":"com.game.rpg_engine_javadoc","l":"RPG_Engine_Javadoc"}];updateSearchResults();

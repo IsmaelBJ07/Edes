@@ -1,0 +1,43 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-private
+-source
+'22'
+-sourcepath
+'C:/Users/ibeljim939/Desktop/DAM1/EDES/RPG_Engine_Javadoc/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/ibeljim939/Desktop/DAM1/EDES/RPG_Engine_Javadoc/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'RPG_Engine_Javadoc 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'RPG_Engine_Javadoc 1.0-SNAPSHOT API'
+com.game.engine
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\src\main\java = 1770748567856
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\allclasses-index.html = 1771341525293
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\allpackages-index.html = 1771341525296
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\deprecated-list.html = 1771341525271
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\element-list = 1771341525202
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\help-doc.html = 1771341525328
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\index-all.html = 1771341525317
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\index.html = 1771341525323
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\member-search-index.js = 1771341525301
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\module-search-index.js = 1771341525297
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\overview-summary.html = 1770750449519
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\overview-tree.html = 1771341525265
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\package-search-index.js = 1771341525299
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\search.html = 1771341525320
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\tag-search-index.js = 1771341525302
+C:\Users\ibeljim939\Desktop\DAM1\EDES\RPG_Engine_Javadoc\target\reports\apidocs\type-search-index.js = 1771341525300
